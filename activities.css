@@ -5,7 +5,6 @@
     font-family: Arial, sans-serif;
 }
 
-/* FIXED BODY */
 body {
     min-height: 100vh;
     background: url('background.jpg') no-repeat center center;
@@ -14,7 +13,6 @@ body {
     color: white;
 }
 
-/* OVERLAY */
 .overlay {
     background: rgba(0, 0, 0, 0.4);
     min-height: 100vh;
@@ -23,7 +21,6 @@ body {
     flex-direction: column;
 }
 
-/* HEADER */
 header {
     display: flex;
     justify-content: space-between;
@@ -34,7 +31,6 @@ header h1 {
     font-size: 26px;
 }
 
-/* NAVIGATION */
 nav a {
     color: #f5f5f5;
     margin-left: 25px;
@@ -46,7 +42,6 @@ nav a:hover {
     color: #ff914d;
 }
 
-/* HERO SECTION */
 .hero {
     padding: 80px;
     flex: 1;
@@ -57,7 +52,6 @@ nav a:hover {
     margin-bottom: 30px;
 }
 
-/* PROJECTS */
 .projects {
     display: flex;
     flex-direction: column;
@@ -91,7 +85,6 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* FIXED FOOTER */
 footer {
     text-align: center;
     padding: 20px;
